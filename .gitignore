@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+/下载资料/
+/skills/xjtlu-lm/
+/.lmcore/
+.env
+.env.*
+*.dpapi
+
+# Secrets — never commit these
+cookie.txt
+session.json
+.credentials.json

@@ -1,0 +1,42 @@
+{
+  "name": "lmcore-cli",
+  "version": "0.1.0",
+  "description": "Read XJTLU Learning Mall courses and download assignment attachments directly over HTTP.",
+  "type": "module",
+  "bin": {
+    "lm": "bin/lm.js",
+    "lmcore": "bin/lm.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "SKILL.md",
+    "run.mjs",
+    "LICENSE",
+    "test",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/http-session.mjs && node test/assignment-download.mjs",
+    "test:windows": "node test/windows-background.mjs",
+    "test:agent": "node test/agent.mjs",
+    "start": "node bin/lm.js",
+    "smoke": "node bin/lm.js --help && node bin/lm.js status"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "keywords": [
+    "xjtlu",
+    "learning-mall",
+    "lm-core",
+    "moodle",
+    "cli",
+    "agent"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "linkedom": "0.18.15",
+    "ws": "8.23.1"
+  }
+}
